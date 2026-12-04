@@ -31,12 +31,12 @@ Let $`P_i`$ be the singlet projector in the logical qubit for the pair complemen
 
 | Native survival event | Bob | Complement |
 | --- | --- | --- |
-| All survive | $`p\rho`$ | Scalar $`p\operatorname{Tr}\rho`$ |
-| None survive | Scalar $`e\operatorname{Tr}\rho`$ | $`e\rho`$ |
-| Only slot $`i`$ survives | Scalar $`\operatorname{Tr}(M_i\rho)`$ | $`F_i\rho F_i`$ |
+| All survive | $`p\rho`$ | Scalar $`p\mathrm{Tr}\rho`$ |
+| None survive | Scalar $`e\mathrm{Tr}\rho`$ | $`e\rho`$ |
+| Only slot $`i`$ survives | Scalar $`\mathrm{Tr}(M_i\rho)`$ | $`F_i\rho F_i`$ |
 | All but slot $`i`$ survive | Classical outcome with effects $`vP_i,(v+\Delta)P_i^\perp`$ | Same classical outcome |
 
-For all survivors the collective filter on the spin-half gauge is $`(\det D)D`$, so its squared norm averaged over the gauge is $`p`$. For no survivors replace $`D`$ by $`\operatorname{diag}(\sqrt a,\sqrt b)`$ to obtain $`e`$. For the two-survivor branch, coupling the surviving pair first gives two logical basis states. The pair singlet contributes $`xy`$ in probability and the remaining spin-half loss contributes $`(a+b)/2`$, giving $`v`$. In the pair-triplet logical state the squared Clebsch–Gordan weights after averaging the two gauges are $`1/3,1/6,1/6,1/3`$. Its probability is $`(x^2 b+y^2 a)/3+xy(a+b)/6=v+\Delta`$. Coupling the lost pair first swaps transmission and loss and gives $`u,u+\Delta`$ for the one-survivor mask. The receiver twirl removes spin coherence, so two surviving slots return only the pair-spin outcome. One surviving slot carries no multiplicity and returns only the mask.
+For all survivors the collective filter on the spin-half gauge is $`(\det D)D`$, so its squared norm averaged over the gauge is $`p`$. For no survivors replace $`D`$ by $`\mathrm{diag}(\sqrt a,\sqrt b)`$ to obtain $`e`$. For the two-survivor branch, coupling the surviving pair first gives two logical basis states. The pair singlet contributes $`xy`$ in probability and the remaining spin-half loss contributes $`(a+b)/2`$, giving $`v`$. In the pair-triplet logical state the squared Clebsch–Gordan weights after averaging the two gauges are $`1/3,1/6,1/6,1/3`$. Its probability is $`(x^2 b+y^2 a)/3+xy(a+b)/6=v+\Delta`$. Coupling the lost pair first swaps transmission and loss and gives $`u,u+\Delta`$ for the one-survivor mask. The receiver twirl removes spin coherence, so two surviving slots return only the pair-spin outcome. One surviving slot carries no multiplicity and returns only the mask.
 
 The complementary column is for this decoded channel. It follows by choosing complementary copies of the mask and of each rank-one measurement outcome, using a one-operator Stinespring map for each scalar branch and the identity branch. This choice is sufficient for capacity and need not equal the raw inaccessible photon environment. One checks trace preservation using $`p+e+3(u+v+\Delta)=1`$.
 
