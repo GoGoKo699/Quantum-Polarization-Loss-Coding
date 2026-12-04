@@ -49,6 +49,8 @@ The [chirality decision theorem](https://github.com/GoGoKo699/Quantum-Chirality-
 
 ## Read the capacity proof in order
 
+In the three-carrier case the logical qubit lives in the two-dimensional multiplicity of spin one half. Prepare the spin gauge maximally mixed. Use the review's twirling map to verify that every admissible axis sequence gives the same decoded channel. In the [three-carrier proof](../science/three_carrier_capacity.md), sector flags give the all-code converse, and rank-one spin measurements identify the branches that contribute identical entropy to Bob and the complement.
+
 1. The finite singlet channel keeps every ordered loss flag and spin label. Use the Schur multiplicities to compute the receiver and environment entropy difference.
 2. A polarization exchange and a physical postfilter implement degradation or antidegradation on invariant inputs. The resulting concavity and permutation symmetry select the uniform singlet for the finite singlet rate.
 3. A fair coin over two allowed orientations gives an all-encoder antidegradability converse at or below mean transmission one half. The four-carrier rate supplies the achievability above it.

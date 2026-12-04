@@ -6,6 +6,8 @@ Bartlett, Rudolph and Spekkens encode information in the multiplicities of colle
 
 Migdał and Banaszek show how a decoherence-free code on carriers undergoing a common rotation preserves a qubit after one particle is removed. Their four-carrier example explains why every three-survivor branch can pass a qubit. The spin-dependent probabilities and two-survivor tags matter in the present capacity calculation because the filter attenuates the polarizations differently. [Particle-loss paper](https://doi.org/10.1103/PhysRevA.84.052318)
 
+The [three-carrier result](../science/three_carrier_capacity.md) uses the known three-qubit noiseless subsystem. Its calculation keeps the full set of loss masks. Two survivors yield a shared spin measurement, while zero or one survivor sends the quantum branch to the complement. Their weights give a capacity threshold strictly above the usual erasure threshold for a calibrated polarization frame. [Three-qubit subsystem](https://doi.org/10.1103/PhysRevA.84.044301) · [Erasure capacity](https://doi.org/10.1103/PhysRevLett.78.3217)
+
 Bacon, Chuang and Harrow give efficient quantum circuits for Schur and Clebsch–Gordan transforms. These supply a route for compiling the inner encoder and decoder in an ideal gate model. The outer coding rate here follows from a capacity theorem, which does not itself give an efficient end-to-end implementation. [Schur transform circuits](https://doi.org/10.1103/PhysRevLett.97.170502)
 
 ## Polarization-dependent attenuation
