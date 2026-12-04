@@ -140,6 +140,8 @@ Q_n(x,y)>0 \quad\Longleftrightarrow\quad x+y>1
 
 This threshold concerns all encoders and decoders. The formula for $`R_n^{(0)}`$ concerns the spin-zero architecture. Optimizing the unrestricted rate at each fixed $`n`$ above threshold is a separate problem.
 
+For blocks shorter than four, [the multiplicity-qubit analysis](three_carrier_capacity.md) gives zero capacity for one or two slots and determines the exact all-code three-slot capacity at equal transmissivity. It also gives the unequal-loss degradable and antidegradable regions through a flagged logical channel.
+
 ## Capacity in the long-coherence limit
 
 Let $`h_2`$ be binary entropy in bits and write

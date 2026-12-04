@@ -368,10 +368,10 @@ Read the [educational bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md) alongside thi
 
 **Central question.** What does the sender gain and what remains a physical requirement?
 
-**Understanding target.** Reconstruct the path from labeled carriers and the spin-zero encoder through the fixed Schur receiver to the sharp threshold and limiting rate. Describe the fixed spectrum, flagged locations, common-axis assumption, unassisted resources, and within-block variation addressed in the robustness result.
+**Understanding target.** Reconstruct the path from labeled carriers and the spin-zero encoder through the fixed Schur receiver to the sharp threshold and limiting rate. For three carriers, use the spin-half multiplicity and enumerate the survival branches. Derive the equal-loss threshold by comparing the identity and erasure weights. Describe how both schemes use the fixed spectrum, labeled survival flags, and common-axis assumption.
 
 **Prerequisites.** [M12](#m12-the-complete-coding-problem), [M19](#m19-four-carrier-rate-and-worked-case), [M23](#m23-the-sharp-positive-rate-threshold), [M26](#m26-the-large-block-all-code-bound), [M27](#m27-within-block-variation), [M28](#m28-the-provenance-of-the-coding-ingredients), [M29](#m29-checking-proof-against-computation).
 
 **Conceptual connection.** Compare the two thresholds in the example with transmissivities 0.490 and 0.509. Determine why one fixed block still helps decide handedness, and identify what extra information is available when the spin tag is retained.
 
-**Sources.** [Capacity proofs and examples](../science/capacity.md). [Chirality decision](../science/schur_receiver.md#using-a-single-block-for-a-chirality-decision).
+**Sources.** [Capacity proofs and examples](../science/capacity.md). [Three-carrier capacity](../science/three_carrier_capacity.md). [Chirality decision](../science/schur_receiver.md#using-a-single-block-for-a-chirality-decision).
