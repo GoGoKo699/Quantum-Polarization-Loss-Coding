@@ -46,7 +46,7 @@ where $`Y`$ is the logical Pauli matrix perpendicular to the trine plane. The st
 ```math
 I_c(\rho)=(p-e)S(\rho)
  -\sum_{i=1}^{3} w_i S(F_i\rho F_i/w_i),
- \qquad w_i=\operatorname{Tr}(M_i\rho).
+ \qquad w_i=\mathrm{Tr}(M_i\rho).
 ```
 
 There is no conditioning on transmission success; the terms already carry their own branch weights. The determinant of every unnormalized filtered state is $`d=u(u+\Delta)\det\rho`$, and the sum of their traces is $`3m`$.
@@ -61,18 +61,18 @@ It is convex in its trace on $`w\ge 2\sqrt d`$. To see this, put $`s=\sqrt{1-4d/
 
 ```math
 \frac{\partial^2 H}{\partial w^2}
- =\frac{\operatorname{atanh}s-s}{s^2\ln 2}\,\frac{ds}{dw},
+ =\frac{\mathrm{atanh}s-s}{s^2\ln 2}\,\frac{ds}{dw},
  \qquad \frac{ds}{dw}=\frac{1-s^2}{sw}.
 ```
 
-Both factors are nonnegative, with the boundary understood by continuity. Jensen's inequality now bounds the sum of the three entropy terms below by $`3H(m,d)`$. At every fixed determinant, the logical $`Y`$ orientation has $`\operatorname{Tr}(P_i\rho)=1/2`$ for each real projector, so all three traces are $`m`$ and Jensen is attained. The entropy of the input is $`G(t)`$ for $`t=4\det\rho`$. In the pure-input case each entropy contribution is zero directly. This proves the scalar optimization without assuming concavity of coherent information for a nondegradable channel. No approximation to the input orientation is needed.
+Both factors are nonnegative, with the boundary understood by continuity. Jensen's inequality now bounds the sum of the three entropy terms below by $`3H(m,d)`$. At every fixed determinant, the logical $`Y`$ orientation has $`\mathrm{Tr}(P_i\rho)=1/2`$ for each real projector, so all three traces are $`m`$ and Jensen is attained. The entropy of the input is $`G(t)`$ for $`t=4\det\rho`$. In the pure-input case each entropy contribution is zero directly. This proves the scalar optimization without assuming concavity of coherent information for a nondegradable channel. No approximation to the input orientation is needed.
 
 ## Exact one-letter positivity threshold
 
 The function $`G`$ is increasing and strictly concave on the interior, with $`G(0)=0`$. Indeed,
 
 ```math
-G'(t)=\frac{\operatorname{atanh}\sqrt{1-t}}{2\sqrt{1-t}\ln 2}
+G'(t)=\frac{\mathrm{atanh}\sqrt{1-t}}{2\sqrt{1-t}\ln 2}
 ```
 
 is positive and decreasing. For $`0\lt\kappa\le 1`$, concavity implies $`G(\kappa t)\ge\kappa G(t)`$. The small-$`t`$ expansion gives
@@ -94,7 +94,7 @@ At or below this threshold every input has nonpositive coherent information and 
 For strict anisotropy in the interior, the thresholds are ordered:
 
 ```math
-e+3u < e+3m\kappa < e+3mG(\kappa) < e+3m.
+e+3u \lt e+3m\kappa \lt e+3mG(\kappa) \lt e+3m.
 ```
 
 The first and last are the inherited antidegradability and degradability thresholds. The third is the positivity threshold for the maximally mixed input. These are thresholds for different statements; the second is not a capacity-zero converse outside the antidegradable region. At equal loss all four coincide, recovering the exact isotropic three-carrier rate. The existing degradable-region capacity formula also follows from the mixed-input optimum there.
@@ -156,7 +156,7 @@ The certified bounds in coherent-information qubits per two logical blocks are
 
 ```math
 \begin{aligned}
-2Q^{(1)}_3&<0.000898464830,\\
+2Q^{(1)}_3&\lt 0.000898464830,\\
 I_c(\rho_2,\mathcal N^{\otimes2})&>0.001111525226,\\
 I_c(\rho_2,\mathcal N^{\otimes2})-2Q^{(1)}_3&>0.000213060396.
 \end{aligned}
