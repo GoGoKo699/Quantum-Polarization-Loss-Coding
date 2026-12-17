@@ -138,7 +138,7 @@ Read the [educational bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md) alongside thi
 
 **Central question.** How do quantum and classical branches contribute to a communication rate?
 
-**Understanding target.** Form the difference of receiver and environment output entropies. Explain why common classical flag entropy cancels and how degradability makes the one-block coherent-information maximum sufficient.
+**Understanding target.** Form the difference of receiver and environment output entropies. Explain why common classical flag entropy cancels and how degradability makes the one-block coherent-information maximum sufficient. Explain why an exact one-letter maximum is only a rate lower bound in general, and why zero is not automatically a capacity converse.
 
 **Prerequisites.** [M04](#m04-the-complementary-receiver), [M05](#m05-blocks-and-adversarial-axes).
 
@@ -154,9 +154,9 @@ Read the [educational bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md) alongside thi
 
 **Prerequisites.** [M05](#m05-blocks-and-adversarial-axes), [M07](#m07-gauge-and-multiplicity), [M10](#m10-splitting-a-singlet-across-a-cut), [M11](#m11-coherent-information-with-flags).
 
-**Conceptual connection.** The rest of the route builds one fixed logical channel, then uses it to characterize the available rates.
+**Conceptual connection.** The rest of the route builds fixed logical channels and evaluates their rates. In the three-carrier superadditivity example, two channel letters consume six physical carriers but their common axes need agree only within each three-carrier group.
 
-**Sources.** [Channel model and assumptions](../science/model.md).
+**Sources.** [Channel model and assumptions](../science/model.md). [Two-letter accounting](../science/three_carrier_coherent_information.md#two-letter-superadditivity).
 
 ## Phase II. Narrative and innovation
 
@@ -264,9 +264,9 @@ Read the [educational bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md) alongside thi
 
 **Prerequisites.** [M07](#m07-gauge-and-multiplicity), [M11](#m11-coherent-information-with-flags), [M17](#m17-reading-the-finite-block-formula), [M20](#m20-degradation-via-a-physical-postfilter).
 
-**Conceptual connection.** The capacity is evaluated by one explicit input for the specified architecture. Coding performance with arbitrary finite-block encodings is a separate question.
+**Conceptual connection.** The capacity is evaluated by one explicit input for the specified architecture. Coding performance with arbitrary finite-block encodings is a separate question. Compare the concavity argument here with the fixed-determinant trace convexity that selects an optimal input orientation for unequal-loss three-carrier coherent information.
 
-**Sources.** [Capacity proofs and examples](../science/capacity.md).
+**Sources.** [Capacity proofs and examples](../science/capacity.md). [Three-carrier optimization](../science/three_carrier_coherent_information.md#exact-one-letter-optimization).
 
 ### M22 A two-orientation adversary
 
@@ -288,9 +288,9 @@ Read the [educational bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md) alongside thi
 
 **Prerequisites.** [M12](#m12-the-complete-coding-problem), [M19](#m19-four-carrier-rate-and-worked-case), [M21](#m21-optimal-input-in-the-singlet-architecture), [M22](#m22-a-two-orientation-adversary).
 
-**Conceptual connection.** For larger blocks a four-carrier construction can be used with the remaining carriers ignored. Counting those carriers changes the rate while preserving positivity at fixed length.
+**Conceptual connection.** For larger blocks a four-carrier construction can be used with the remaining carriers ignored. Counting those carriers changes the rate while preserving positivity at fixed length. For three carriers, distinguish antidegradability, exact one-letter positivity, maximally mixed positivity and degradability. Explain why biased logical inputs certify a larger positive region for unequal loss.
 
-**Sources.** [Capacity proofs and examples](../science/capacity.md).
+**Sources.** [Capacity proofs and examples](../science/capacity.md). [Exact three-carrier threshold](../science/three_carrier_coherent_information.md#exact-one-letter-positivity-threshold).
 
 ### M24 The polarization-resolved limiting rate
 
@@ -344,7 +344,7 @@ Read the [educational bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md) alongside thi
 
 **Central question.** Which ideas come from reference-frame work, and which address polarization-dependent loss here?
 
-**Understanding target.** Trace rotational multiplicities, single-particle-loss immunity, and the flagged loss model to their sources. Identify the role of the two-survivor tags, the orientation-free filter reduction, and the worst-case capacity bounds.
+**Understanding target.** Trace rotational multiplicities, single-particle-loss immunity, and the flagged loss model to their sources. Identify the role of the two-survivor tags, the orientation-free filter reduction and the worst-case capacity bounds. Credit the known near-pure entropy singularity and correlated W-state method; distinguish their application to the exact optimized three-mask logical channel from calibrated single-carrier attenuation.
 
 **Prerequisites.** [M09](#m09-twirling-about-an-unknown-reference), [M13](#m13-the-four-carrier-encoder), [M16](#m16-exact-orientation-cancellation), [M18](#m18-four-carrier-branch-structure), [M23](#m23-the-sharp-positive-rate-threshold), [M26](#m26-the-large-block-all-code-bound).
 
@@ -356,11 +356,11 @@ Read the [educational bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md) alongside thi
 
 **Central question.** What can finite calculations verify in the four-carrier example?
 
-**Understanding target.** Compare the spin-sector sum with direct matrix evaluation at several orientations and check normalization and the scalar-transmission case. For four carriers, test the two-survivor tag and mask effects on every logical matrix unit.
+**Understanding target.** Compare the spin-sector sum with direct matrix evaluation at several orientations and check normalization and the scalar-transmission case. For four carriers, test the two-survivor tag and mask effects on every logical matrix unit. For three carriers, reproduce the biased-input example, compare the full output entropy with the scalar optimum, then certify the strict two-letter improvement using rational eigenvalue intervals and a continuum upper bound.
 
 **Prerequisites.** [M17](#m17-reading-the-finite-block-formula), [M19](#m19-four-carrier-rate-and-worked-case), [M22](#m22-a-two-orientation-adversary), [M26](#m26-the-large-block-all-code-bound), [M27](#m27-within-block-variation).
 
-**Conceptual connection.** Numerical reproduction catches normalization, indexing, and branch mistakes. The all-axis and all-code statements follow from the mathematical proofs.
+**Conceptual connection.** Numerical reproduction catches normalization, indexing, and branch mistakes. The all-axis and all-code statements follow from mathematical proofs; the finite superadditivity certificate encloses the complete single-letter domain rather than estimating a sampled maximum.
 
 **Sources.** [Finite verification](../verification/README.md).
 
@@ -368,10 +368,10 @@ Read the [educational bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md) alongside thi
 
 **Central question.** What does the sender gain and what remains a physical requirement?
 
-**Understanding target.** Reconstruct the path from labeled carriers and the spin-zero encoder through the fixed Schur receiver to the sharp threshold and limiting rate. For three carriers, use the spin-half multiplicity and enumerate the survival branches. Derive the equal-loss threshold by comparing the identity and erasure weights. Describe how both schemes use the fixed spectrum, labeled survival flags, and common-axis assumption.
+**Understanding target.** Reconstruct the path from labeled carriers and the spin-zero encoder through the fixed Schur receiver to the sharp threshold and limiting rate. For three carriers, use the spin-half multiplicity and enumerate the survival branches. Derive the equal-loss threshold by comparing the identity and erasure weights. At unequal loss, derive the exact scalar one-letter optimum using the three planar effects, find its positivity boundary and explain the small rate onset. Compare the certified two-letter input with every one-letter input. Distinguish what is known about positivity from the still-open regularized capacity. Describe how both schemes use the fixed spectrum, labeled survival flags and common-axis assumption.
 
 **Prerequisites.** [M12](#m12-the-complete-coding-problem), [M19](#m19-four-carrier-rate-and-worked-case), [M23](#m23-the-sharp-positive-rate-threshold), [M26](#m26-the-large-block-all-code-bound), [M27](#m27-within-block-variation), [M28](#m28-the-provenance-of-the-coding-ingredients), [M29](#m29-checking-proof-against-computation).
 
 **Conceptual connection.** Compare the two thresholds in the example with transmissivities 0.490 and 0.509. Determine why one fixed block still helps decide handedness, and identify what extra information is available when the spin tag is retained.
 
-**Sources.** [Capacity proofs and examples](../science/capacity.md). [Three-carrier capacity](../science/three_carrier_capacity.md). [Chirality decision](../science/schur_receiver.md#using-a-single-block-for-a-chirality-decision).
+**Sources.** [Capacity proofs and examples](../science/capacity.md). [Three-carrier capacity](../science/three_carrier_capacity.md). [Optimized one-letter law and two-letter certificate](../science/three_carrier_coherent_information.md). [Chirality decision](../science/schur_receiver.md#using-a-single-block-for-a-chirality-decision).
